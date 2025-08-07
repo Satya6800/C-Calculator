@@ -1,0 +1,10 @@
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SuperCalculator.csproj.AssemblyReference.cache
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SuperCalculator.Form1.resources
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SuperCalculator.Properties.Resources.resources
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SuperCalculator.csproj.GenerateResource.cache
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SuperCalculator.csproj.CoreCompileInputs.cache
+D:\C#\SuperCalculator\SuperCalculator\bin\Debug\SatyaCalculator.exe.config
+D:\C#\SuperCalculator\SuperCalculator\bin\Debug\SatyaCalculator.exe
+D:\C#\SuperCalculator\SuperCalculator\bin\Debug\SatyaCalculator.pdb
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SatyaCalculator.exe
+D:\C#\SuperCalculator\SuperCalculator\obj\Debug\SatyaCalculator.pdb
